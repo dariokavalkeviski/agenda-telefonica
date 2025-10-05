@@ -1,0 +1,15 @@
+# Agenda Telefônica - Dependências
+# Este projeto usa apenas bibliotecas padrão do Python
+# Não são necessárias dependências externas
+
+# Bibliotecas utilizadas (já incluídas no Python):
+# - tkinter (interface gráfica)
+# - csv (manipulação de arquivos CSV)
+# - os (operações do sistema)
+# - re (expressões regulares)
+# - typing (anotações de tipo)
+
+# Para desenvolvimento (opcional):
+# - pytest (para testes)
+# - black (formatação de código)
+# - flake8 (linting) 
